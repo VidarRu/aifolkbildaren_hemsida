@@ -2,7 +2,7 @@
 
 Vidar Kjerstadius hemsida för AI-Folkbildaren (AI-utbildningar för bibliotek). Flyttas från WordPress.com till GitHub Pages.
 
-**Läs `PROGRESS.md` först** – där finns plan, beslut, öppna frågor och deadline (27 december 2026). Uppdatera den när något blir klart eller beslutas, och lägg en rad i loggen.
+**Läs `PROGRESS.md` först** – där finns plan, beslut och öppna frågor. Ingen fast deadline: flytten görs i lugn takt innan WordPress förnyas nästa gång (november–december 2027). Uppdatera den när något blir klart eller beslutas, och lägg en rad i loggen.
 
 ## Struktur
 

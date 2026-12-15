@@ -1,11 +1,11 @@
 # Flytt av aifolkbildaren.se – plan och status
 
-> **Deadline: 27 december 2026.** Då går WordPress-kopplingen av domänen ut (betald t.o.m. 2026-12-27, förnyas automatiskt).
-> Målet är att domänbytet är klart **senast ~16 december**, så att det finns marginal över jul.
+> **Ingen fast deadline längre.** WordPress-planen förnyades automatiskt den 27 november 2026 och är betald ett år till. Flytten görs därför **i lugn takt** (beslutat 2026-12-15). WordPress-sidan fungerar som buffert under tiden: hemsida, DNS och e-post fortsätter att fungera som vanligt tills domänbytet är gjort.
+> Enda tidsgränsen: flytten ska vara klar **innan WordPress förnyas nästa gång**: betalplanen i november 2027 och domänkopplingen den 27 december 2027 (betald t.o.m. 2027-12-27 och förnyas automatiskt, kontrollerat 2026-12-15). Stäng av båda förnyelserna i tid.
 >
 > Den här filen är projektets minne. Uppdatera den varje gång något blir klart eller beslutas.
 
-Senast uppdaterad: 2026-11-25
+Senast uppdaterad: 2026-12-15
 
 ---
 
@@ -38,6 +38,7 @@ Senast uppdaterad: 2026-11-25
 - **Kontaktadress:** Gmail-adressen visas på sidan (den Vidar läser varje dag).
 - **Textändringar godkända:** "pedagogisk" (inte "politisk") om den publika föreläsningen, och ingen ålder i presentationen.
 - **Titan:** användes tidigare men är felinställd och ska inte användas – DNS-posterna för Titan tas bort.
+- **GitHub Pages i lugn takt (beslutat 2026-12-15):** hemsidan byggs färdigt här och flyttar till GitHub Pages som planerat, men utan brådska. Alternativet att i stället bygga om designen i WordPress valdes bort: WordPress tar bort egen JavaScript och ger mindre frihet över designen, och sidan är redan byggd för GitHub Pages. WordPress-året används som buffert. Claude har en koppling till WordPress.com-kontot och kan läsa sidor, inlägg och DNS-poster därifrån vid behov.
 - **Nyhetsbrev (beslutat 2026-11-25):** **Substack** ersätter MailerLite. Adresslistan från MailerLite flyttas över. Avsändaradressen behöver inte vara densamma som förut.
 
 ## Öppna frågor / beslut som behövs
@@ -54,9 +55,11 @@ Senast uppdaterad: 2026-11-25
 
 ---
 
-## Plan vecka för vecka
+## Plan i steg
 
-### Vecka 48 (24–30 nov) – Första version och granskning
+Ingen fast tidplan: ta ett steg i taget när det passar. Ordningen spelar roll, särskilt att DNS-posterna ligger på plats hos Misshosting innan namnservrarna byts.
+
+### Steg 1 – Första version och granskning
 - [x] Inventera WordPress-sidan (innehåll, menyer, DNS)
 - [x] Bygga startsida + resursbibliotek i portalens design, ljusare
 - [x] Skriva denna plan + DNS-inventering
@@ -64,7 +67,7 @@ Senast uppdaterad: 2026-11-25
 - [x] Pull request skapad med första versionen
 - [ ] **Vidar:** granska texter och design
 
-### Vecka 49 (1–7 dec) – Innehåll och förberedelser
+### Steg 2 – Innehåll och förberedelser
 - [x] Uppdaterad meritlista in på sidan
 - [ ] Bilder: ladda upp och placera ut (ersätt `.ph`-rutorna)
 - [ ] Finslipa utbildningsupplägget
@@ -73,14 +76,14 @@ Senast uppdaterad: 2026-11-25
 - [ ] **Vidar:** logga in på Misshosting och kontrollera att du kan hantera DNS-poster där för domänen (det är dit DNS ska flyttas)
 - [ ] Starta Substack och flytta adresslistan från MailerLite (se *Nytt nyhetsbrev*)
 
-### Vecka 50 (8–14 dec) – Klart för lansering
+### Steg 3 – Klart för lansering
 - [ ] Omdirigeringssidor för gamla WordPress-adresser (se lista nedan)
 - [ ] Ta bort `noindex` i `<head>` på alla sidor
 - [ ] Favicon + delningsbild (`og:image`)
 - [ ] Sista genomgång: mobil, mörkt läge, länkar, stavning
 - [ ] Lägg in alla DNS-poster i Misshostings DNS **i förväg** (enligt `docs/dns-inventering.md`) – de gör ingen skillnad förrän namnservrarna byts
 
-### Vecka 51 (15–21 dec) – Domänbytet (helst må–tis 15–16 dec)
+### Steg 4 – Domänbytet (välj en vardag när du har tid att kontrollera e-posten efteråt)
 - [ ] GitHub: verifiera domänen (Profil → Settings → Pages → Add a domain) – ger en TXT-post att lägga in
 - [ ] Lägg till filen `CNAME` med innehållet `aifolkbildaren.se` i repot / ange domänen under Settings → Pages
 - [ ] Hos Misshosting: byt namnservrar från WordPress.com till Misshostings egna
@@ -88,14 +91,14 @@ Senast uppdaterad: 2026-11-25
 - [ ] Kontrollera: sajten laddar på `aifolkbildaren.se` och `www.aifolkbildaren.se`, slå på **Enforce HTTPS**
 - [ ] **Kontrollera e-posten:** skicka och ta emot på domänadressen (Microsoft 365)
 
-### Vecka 52 (22–27 dec) – Avveckling och marginal
-- [ ] WordPress.com: stäng av automatisk förnyelse av domänkopplingen **och betalplanen** (Upgrades → Purchases). Planen behövs inte längre: domänen ägs via Misshosting och e-posten går via Microsoft 365
+### Steg 5 – Avveckling (när allt har fungerat ett tag)
+- [ ] WordPress.com: stäng av automatisk förnyelse av domänkopplingen **och betalplanen** (Upgrades → Purchases), senast före nästa förnyelse (planen november 2027, domänkopplingen 27 december 2027). Planen behövs inte längre: domänen ägs via Misshosting och e-posten går via Microsoft 365
 - [ ] MailerLite: avsluta kontot när prenumeranterna är exporterade
 - [ ] Koppla bort domänen från WordPress-sajten
 - [ ] Låt WordPress-sajten ligga kvar (privat) en tid som backup, eller radera när allt är verifierat
 - [ ] Google Search Console: lägg till/verifiera sajten igen om det behövs
 
-### Senare (efter 27 dec)
+### Senare (efter flytten)
 - [ ] **Nyhetsbrevssida** (`/nyhetsbrev/`) där utskicken publiceras/speglas så att man kan läsa dem på sajten
 - [ ] Fler resurser i resursbiblioteket (material från utbildningarna)
 
@@ -161,6 +164,7 @@ Undersidor under `/utbildningsmoduler/`: `teoretisk-introduktion-till-generativ-
 
 ## Logg
 
+- **2026-12-15** – Den gamla deadlinen föll bort: WordPress-planen förnyades automatiskt 27 november 2026, och domänkopplingen är betald t.o.m. 27 december 2027. Beslut: flytten till GitHub Pages görs i lugn takt, och WordPress används som buffert under tiden. Att bygga om designen i WordPress valdes bort. Planen omskriven från veckor till steg.
 - **2026-11-25** – Meritlistan uppdaterad med 21 avslutade uppdrag från CRM:en. Samma lista inlagd i CV:t i Google Drive.
 - **2026-11-25** – Hemsidan publicerad som förhandsvisning på `vidarru.github.io/aifolkbildaren_hemsida/`. Beslut: nyhetsbrevet flyttar till Substack, och adresslistan från MailerLite förs över.
 - **2026-11-25** – Beslut: domänen kopplas till det här repot (alt. A), Gmail visas som kontaktadress, "pedagogisk" och borttagen ålder godkända, Titan tas bort. Plan för nytt nyhetsbrev tillagd. Pull request skapad.
